@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo App — LocalStorage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" role="application" aria-label="Todo application">
+    <header>
+      <div>
+        <h1>Todo App</h1>
+        <div class="subtitle">Simple todos saved in localStorage</div>
+      </div>
+    </header>
+
+    <section class="controls">
+      <div class="new-todo">
+        <input id="todoInput" type="text" placeholder="Add a new todo and press Enter or click Add" />
+        <button id="addBtn" class="btn">Add</button>
+      </div>
+    </section>
+
+    <section class="list" id="todoList"></section>
+
+    <div class="footer">
+      <div class="left">
+        <span id="remainingCount" class="small">0 items left</span>
+        <button id="clearCompleted" class="btn secondary">Clear completed</button>
+      </div>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Active</button>
+        <button class="filter" data-filter="completed">Completed</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
